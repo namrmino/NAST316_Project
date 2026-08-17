@@ -1,0 +1,79 @@
+
+Eigenvalues of the Correlation Matrix
+             Eigenvalue   Difference   Proportion   Cumulative
+  Factor 1       2.0034       1.1712       0.5009       0.5009
+  Factor 2       0.8322       0.0725       0.2081       0.7089
+  Factor 3       0.7597       0.3552       0.1899       0.8989
+  Factor 4       0.4046       0.0000       0.1011       1.0000
+
+Factor Pattern
+                Factor1
+C1_1             0.6337
+C1_2             0.8330
+C1_3             0.7823
+C1_4             0.5441
+
+Final Communality Estimates
+C1_1             0.4016
+C1_2             0.6939
+C1_3             0.6119
+C1_4             0.2960
+
+Variance Explained by Each Factor
+SS Loadings              2.0034
+Proportion Var           0.5009
+Cumulative Var           0.5009
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+F1               2  1 2     
+
+Number of Observations Read        25
+Number of Observations Used        25
+
+                            The GLM Procedure                             
+                        Dependent Variable: mean1                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00562      0.00562      0.02    0.8942
+Error                  23         7.15937      0.31128                    
+Corrected Total        24         7.16500                                 
+
+R-Square  Coeff Var  Root MSE  MEAN1 Mean
+--------  ---------  --------  ----------
+0.000785   28.32092  0.557922    1.970000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+F1               1    0.00562      0.00562      0.02    0.8942
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+F1               1      0.00563      0.00563      0.02    0.8942
+
+         Means for Effect: F1         
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1          1.96250   0.59202        20
+2          2.00000   0.35355         5
+
+Tukey's Studentized Range (HSD) Test for MEAN1
+
+                                             
+-----------------------------------  --------
+Alpha                                    0.05
+Error Degrees of Freedom                   23
+Error Mean Square                    0.311277
+Critical Value of Studentized Range   2.92552
+
+Means with the same letter are not significantly different.
+
+Tukey Grouping      Mean         N  F1      
+--------------  --------  --------  --------
+A                 2.0000         5  2       
+A                 1.9625        20  1       
+

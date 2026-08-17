@@ -1,0 +1,4070 @@
+                                                   The FREQ Procedure
+
+Table of F1 by A1
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         5 |         6 |         2 |         5 |         20
+   |      8.00 |     20.00 |     24.00 |      8.00 |     20.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         0 |         1 |         2 |         2 |          5
+   |      0.00 |      0.00 |      4.00 |      8.00 |      8.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         5 |         7 |         4 |         7 |         25
+
+Statistics for Table of F1 by A1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 4.4643       0.3468
+Likelihood Ratio Chi-Square               4 5.3575       0.2525
+Mantel-Haenszel Chi-Square                1 2.5345       0.1114
+
+Phi Coefficient                      0.4226
+Contingency Coefficient              0.3892
+Cramer's V                           0.4226
+
+WARNING: 80% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by A1
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         0 |         0 |         1 |          2
+   |      0.00 |      4.00 |      0.00 |      0.00 |      4.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         0 |         4 |         2 |         4 |         12
+   |      8.00 |      0.00 |     16.00 |      8.00 |     16.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         4 |         3 |         2 |         2 |         11
+   |      0.00 |     16.00 |     12.00 |      8.00 |      8.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         5 |         7 |         4 |         7 |         25
+
+Statistics for Table of F2 by A1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 8.8258       0.3572
+Likelihood Ratio Chi-Square               8 12.2900       0.1387
+Mantel-Haenszel Chi-Square                1 0.2955       0.5867
+
+Phi Coefficient                      0.5942
+Contingency Coefficient              0.5108
+Cramer's V                           0.4201
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by A1
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         0 |         0 |         2 |          3
+   |      0.00 |      4.00 |      0.00 |      0.00 |      8.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         0 |         4 |         1 |         3 |          9
+   |      4.00 |      0.00 |     16.00 |      4.00 |     12.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         3 |         2 |         3 |         1 |         10
+   |      4.00 |     12.00 |      8.00 |     12.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         1 |         0 |         1 |          3
+   |      0.00 |      4.00 |      4.00 |      0.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         5 |         7 |         4 |         7 |         25
+
+Statistics for Table of F3 by A1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 10.6409       0.5599
+Likelihood Ratio Chi-Square              12 14.1264       0.2927
+Mantel-Haenszel Chi-Square                1 1.0165       0.3133
+
+Phi Coefficient                      0.6524
+Contingency Coefficient              0.5464
+Cramer's V                           0.3767
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by A1
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         1 |         2 |         3 |          6
+   |      0.00 |      0.00 |      4.00 |      8.00 |     12.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         3 |         5 |         1 |         3 |         13
+   |      4.00 |     12.00 |     20.00 |      4.00 |     12.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         2 |         1 |         1 |         1 |          6
+   |      4.00 |      8.00 |      4.00 |      4.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         5 |         7 |         4 |         7 |         25
+
+Statistics for Table of F4 by A1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 7.0124       0.5353
+Likelihood Ratio Chi-Square               8 8.2247       0.4118
+Mantel-Haenszel Chi-Square                1 3.8793       0.0489
+
+Phi Coefficient                      0.5296
+Contingency Coefficient              0.4680
+Cramer's V                           0.3745
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by A1
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         0 |         3 |         1 |         4 |          9
+   |      4.00 |      0.00 |     12.00 |      4.00 |     16.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         5 |         4 |         3 |         3 |         16
+   |      4.00 |     20.00 |     16.00 |     12.00 |     12.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         5 |         7 |         4 |         7 |         25
+
+Statistics for Table of F5 by A1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 4.6937       0.3202
+Likelihood Ratio Chi-Square               4 6.2782       0.1793
+Mantel-Haenszel Chi-Square                1 1.4106       0.2350
+
+Phi Coefficient                      0.4333
+Contingency Coefficient              0.3976
+Cramer's V                           0.4333
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by A1
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         3 |         1 |         5 |          9
+   |      0.00 |      0.00 |     12.00 |      4.00 |     20.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         3 |         3 |         2 |         1 |         10
+   |      4.00 |     12.00 |     12.00 |      8.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         1 |         0 |         0 |          1
+   |      0.00 |      0.00 |      4.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+5  |         1 |         2 |         0 |         1 |         1 |          5
+   |      4.00 |      8.00 |      0.00 |      4.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         5 |         7 |         4 |         7 |         25
+
+Statistics for Table of F6 by A1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 13.0437       0.3659
+Likelihood Ratio Chi-Square              12 16.2194       0.1814
+Mantel-Haenszel Chi-Square                1 2.9537       0.0857
+
+Phi Coefficient                      0.7223
+Contingency Coefficient              0.5855
+Cramer's V                           0.4170
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by A2
+
+Frequency
+Percent
+
+F1 |         1 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------
+1  |        19 |         0 |         1 |         20
+   |     76.00 |      0.00 |      4.00 |      80.00
+---+-----------+-----------+-----------+-----------
+2  |         4 |         1 |         0 |          5
+   |     16.00 |      4.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |        23 |         1 |         1 |         25
+
+Statistics for Table of F1 by A2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 4.3478       0.1137
+Likelihood Ratio Chi-Square               2 3.7664       0.1521
+Mantel-Haenszel Chi-Square                1 0.5000       0.4795
+
+Phi Coefficient                      0.4170
+Contingency Coefficient              0.3849
+Cramer's V                           0.4170
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by A2
+
+Frequency
+Percent
+
+F2 |         1 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         2 |         0 |         0 |          2
+   |      8.00 |      0.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------
+2  |        10 |         1 |         1 |         12
+   |     40.00 |      4.00 |      4.00 |      48.00
+---+-----------+-----------+-----------+-----------
+3  |        11 |         0 |         0 |         11
+   |     44.00 |      0.00 |      0.00 |      44.00
+---+-----------+-----------+-----------+-----------
+Total |        23 |         1 |         1 |         25
+
+Statistics for Table of F2 by A2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 2.3551       0.6708
+Likelihood Ratio Chi-Square               4 3.1250       0.5371
+Mantel-Haenszel Chi-Square                1 0.6639       0.4152
+
+Phi Coefficient                      0.3069
+Contingency Coefficient              0.2934
+Cramer's V                           0.2170
+
+WARNING: 78% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by A2
+
+Frequency
+Percent
+
+F3 |         1 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         3 |         0 |         0 |          3
+   |     12.00 |      0.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------
+2  |         8 |         1 |         0 |          9
+   |     32.00 |      4.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------
+3  |         9 |         0 |         1 |         10
+   |     36.00 |      0.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         3 |         0 |         0 |          3
+   |     12.00 |      0.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------
+Total |        23 |         1 |         1 |         25
+
+Statistics for Table of F3 by A2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 3.3333       0.7660
+Likelihood Ratio Chi-Square               6 3.9304       0.6861
+Mantel-Haenszel Chi-Square                1 0.0175       0.8946
+
+Phi Coefficient                      0.3651
+Contingency Coefficient              0.3430
+Cramer's V                           0.2582
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by A2
+
+Frequency
+Percent
+
+F4 |         1 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         6 |         0 |         0 |          6
+   |     24.00 |      0.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------
+2  |        11 |         1 |         1 |         13
+   |     44.00 |      4.00 |      4.00 |      52.00
+---+-----------+-----------+-----------+-----------
+3  |         6 |         0 |         0 |          6
+   |     24.00 |      0.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------
+Total |        23 |         1 |         1 |         25
+
+Statistics for Table of F4 by A2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 2.0067       0.7345
+Likelihood Ratio Chi-Square               4 2.7761       0.5960
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.2833
+Contingency Coefficient              0.2726
+Cramer's V                           0.2003
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by A2
+
+Frequency
+Percent
+
+F5 |         1 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         7 |         1 |         1 |          9
+   |     28.00 |      4.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |        16 |         0 |         0 |         16
+   |     64.00 |      0.00 |      0.00 |      64.00
+---+-----------+-----------+-----------+-----------
+Total |        23 |         1 |         1 |         25
+
+Statistics for Table of F5 by A2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 3.8647       0.1448
+Likelihood Ratio Chi-Square               2 4.4038       0.1106
+Mantel-Haenszel Chi-Square                1 3.5556       0.0593
+
+Phi Coefficient                      0.3932
+Contingency Coefficient              0.3659
+Cramer's V                           0.3932
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by A2
+
+Frequency
+Percent
+
+F6 |         1 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         8 |         1 |         0 |          9
+   |     32.00 |      4.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |        10 |         0 |         0 |         10
+   |     40.00 |      0.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         1 |         0 |         0 |          1
+   |      4.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------
+5  |         4 |         0 |         1 |          5
+   |     16.00 |      0.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |        23 |         1 |         1 |         25
+
+Statistics for Table of F6 by A2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 5.9420       0.4297
+Likelihood Ratio Chi-Square               6 5.4281       0.4902
+Mantel-Haenszel Chi-Square                1 1.0519       0.3051
+
+Phi Coefficient                      0.4875
+Contingency Coefficient              0.4382
+Cramer's V                           0.3447
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by A4
+
+Frequency
+Percent
+
+F1 |         2 |         3 |      Total
+---+-----------+-----------+-----------
+1  |         2 |         3 |          5
+   |     22.22 |     33.33 |      55.56
+---+-----------+-----------+-----------
+2  |         2 |         2 |          4
+   |     22.22 |     22.22 |      44.44
+---+-----------+-----------+-----------
+Total |         4 |         5 |          9
+
+Statistics for Table of F1 by A4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.0900       0.7642
+Likelihood Ratio Chi-Square               1 0.0900       0.7642
+Continuity Adj. Chi-Square                1 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.0800       0.7773
+
+Phi Coefficient                     -0.1000
+Contingency Coefficient              0.0995
+Cramer's V                          -0.1000
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            2
+Left-sided Pr <= F                             0.6429
+Right-sided Pr >= F                            0.8333
+
+Table Probability (P)                          0.4762
+Two-sided Pr <= P                              1.0000
+
+
+Table of F2 by A4
+
+Frequency
+Percent
+
+F2 |         2 |         3 |      Total
+---+-----------+-----------+-----------
+2  |         2 |         2 |          4
+   |     22.22 |     22.22 |      44.44
+---+-----------+-----------+-----------
+3  |         2 |         3 |          5
+   |     22.22 |     33.33 |      55.56
+---+-----------+-----------+-----------
+Total |         4 |         5 |          9
+
+Statistics for Table of F2 by A4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.0900       0.7642
+Likelihood Ratio Chi-Square               1 0.0900       0.7642
+Continuity Adj. Chi-Square                1 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.0800       0.7773
+
+Phi Coefficient                      0.1000
+Contingency Coefficient              0.0995
+Cramer's V                           0.1000
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            2
+Left-sided Pr <= F                             0.8333
+Right-sided Pr >= F                            0.6429
+
+Table Probability (P)                          0.4762
+Two-sided Pr <= P                              1.0000
+
+
+Table of F3 by A4
+
+Frequency
+Percent
+
+F3 |         2 |         3 |      Total
+---+-----------+-----------+-----------
+2  |         1 |         2 |          3
+   |     11.11 |     22.22 |      33.33
+---+-----------+-----------+-----------
+3  |         3 |         2 |          5
+   |     33.33 |     22.22 |      55.56
+---+-----------+-----------+-----------
+4  |         0 |         1 |          1
+   |      0.00 |     11.11 |      11.11
+---+-----------+-----------+-----------
+Total |         4 |         5 |          9
+
+Statistics for Table of F3 by A4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 1.4400       0.4868
+Likelihood Ratio Chi-Square               2 1.8161       0.4033
+Mantel-Haenszel Chi-Square                1 0.0125       0.9110
+
+Phi Coefficient                      0.4000
+Contingency Coefficient              0.3714
+Cramer's V                           0.4000
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by A4
+
+Frequency
+Percent
+
+F4 |         2 |         3 |      Total
+---+-----------+-----------+-----------
+1  |         2 |         2 |          4
+   |     22.22 |     22.22 |      44.44
+---+-----------+-----------+-----------
+2  |         2 |         2 |          4
+   |     22.22 |     22.22 |      44.44
+---+-----------+-----------+-----------
+3  |         0 |         1 |          1
+   |      0.00 |     11.11 |      11.11
+---+-----------+-----------+-----------
+Total |         4 |         5 |          9
+
+Statistics for Table of F4 by A4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 0.9000       0.6376
+Likelihood Ratio Chi-Square               2 1.2750       0.5286
+Mantel-Haenszel Chi-Square                1 0.4000       0.5271
+
+Phi Coefficient                      0.3162
+Contingency Coefficient              0.3015
+Cramer's V                           0.3162
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by A4
+
+Frequency
+Percent
+
+F5 |         2 |         3 |      Total
+---+-----------+-----------+-----------
+1  |         2 |         1 |          3
+   |     22.22 |     11.11 |      33.33
+---+-----------+-----------+-----------
+2  |         2 |         4 |          6
+   |     22.22 |     44.44 |      66.67
+---+-----------+-----------+-----------
+Total |         4 |         5 |          9
+
+Statistics for Table of F5 by A4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.9000       0.3428
+Likelihood Ratio Chi-Square               1 0.9081       0.3406
+Continuity Adj. Chi-Square                1 0.0563       0.8125
+Mantel-Haenszel Chi-Square                1 0.8000       0.3711
+
+Phi Coefficient                      0.3162
+Contingency Coefficient              0.3015
+Cramer's V                           0.3162
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            2
+Left-sided Pr <= F                             0.9524
+Right-sided Pr >= F                            0.4048
+
+Table Probability (P)                          0.3571
+Two-sided Pr <= P                              0.5238
+
+
+Table of F6 by A4
+
+Frequency
+Percent
+
+F6 |         2 |         3 |      Total
+---+-----------+-----------+-----------
+1  |         2 |         1 |          3
+   |     22.22 |     11.11 |      33.33
+---+-----------+-----------+-----------
+2  |         2 |         3 |          5
+   |     22.22 |     33.33 |      55.56
+---+-----------+-----------+-----------
+5  |         0 |         1 |          1
+   |      0.00 |     11.11 |      11.11
+---+-----------+-----------+-----------
+Total |         4 |         5 |          9
+
+Statistics for Table of F6 by A4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 1.4400       0.4868
+Likelihood Ratio Chi-Square               2 1.8161       0.4033
+Mantel-Haenszel Chi-Square                1 1.2000       0.2733
+
+Phi Coefficient                      0.4000
+Contingency Coefficient              0.3714
+Cramer's V                           0.4000
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by B1
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         8 |         8 |         2 |         20
+   |      8.00 |     32.00 |     32.00 |      8.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         1 |         3 |         1 |          5
+   |      0.00 |      4.00 |     12.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         9 |        11 |         3 |         25
+
+Statistics for Table of F1 by B1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 1.6414       0.6500
+Likelihood Ratio Chi-Square               3 2.0311       0.5660
+Mantel-Haenszel Chi-Square                1 1.5000       0.2207
+
+Phi Coefficient                      0.2562
+Contingency Coefficient              0.2482
+Cramer's V                           0.2562
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by B1
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         2 |         0 |          2
+   |      0.00 |      0.00 |      8.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         6 |         2 |         2 |         12
+   |      8.00 |     24.00 |      8.00 |      8.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         3 |         7 |         1 |         11
+   |      0.00 |     12.00 |     28.00 |      4.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         9 |        11 |         3 |         25
+
+Statistics for Table of F2 by B1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 8.7351       0.1890
+Likelihood Ratio Chi-Square               6 10.5376       0.1038
+Mantel-Haenszel Chi-Square                1 0.3934       0.5305
+
+Phi Coefficient                      0.5911
+Contingency Coefficient              0.5089
+Cramer's V                           0.4180
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by B1
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         2 |         0 |          3
+   |      0.00 |      4.00 |      8.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         4 |         2 |         2 |          9
+   |      4.00 |     16.00 |      8.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         3 |         5 |         1 |         10
+   |      4.00 |     12.00 |     20.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         2 |         0 |          3
+   |      0.00 |      4.00 |      8.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         9 |        11 |         3 |         25
+
+Statistics for Table of F3 by B1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 4.2186       0.8964
+Likelihood Ratio Chi-Square               9 5.3575       0.8021
+Mantel-Haenszel Chi-Square                1 0.0033       0.9543
+
+Phi Coefficient                      0.4108
+Contingency Coefficient              0.3800
+Cramer's V                           0.2372
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by B1
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         3 |         2 |         1 |          6
+   |      0.00 |     12.00 |      8.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         2 |         7 |         2 |         13
+   |      8.00 |      8.00 |     28.00 |      8.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         4 |         2 |         0 |          6
+   |      0.00 |     16.00 |      8.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         9 |        11 |         3 |         25
+
+Statistics for Table of F4 by B1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 6.8247       0.3374
+Likelihood Ratio Chi-Square               6 8.3726       0.2121
+Mantel-Haenszel Chi-Square                1 0.5000       0.4795
+
+Phi Coefficient                      0.5225
+Contingency Coefficient              0.4631
+Cramer's V                           0.3694
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by B1
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         1 |         6 |         0 |          9
+   |      8.00 |      4.00 |     24.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         8 |         5 |         3 |         16
+   |      0.00 |     32.00 |     20.00 |     12.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         9 |        11 |         3 |         25
+
+Statistics for Table of F5 by B1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 9.3049       0.0255
+Likelihood Ratio Chi-Square               3 11.2337       0.0105
+Mantel-Haenszel Chi-Square                1 0.5104       0.4750
+
+Phi Coefficient                      0.6101
+Contingency Coefficient              0.5208
+Cramer's V                           0.6101
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by B1
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         3 |         4 |         1 |          9
+   |      4.00 |     12.00 |     16.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         3 |         5 |         2 |         10
+   |      0.00 |     12.00 |     20.00 |      8.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         1 |         0 |          1
+   |      0.00 |      0.00 |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------
+5  |         1 |         3 |         1 |         0 |          5
+   |      4.00 |     12.00 |      4.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         9 |        11 |         3 |         25
+
+Statistics for Table of F6 by B1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 5.8754       0.7523
+Likelihood Ratio Chi-Square               9 7.3120       0.6047
+Mantel-Haenszel Chi-Square                1 1.6461       0.1995
+
+Phi Coefficient                      0.4848
+Contingency Coefficient              0.4362
+Cramer's V                           0.2799
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by B3
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         7 |         1 |         1 |         10
+   |      9.09 |     63.64 |      9.09 |      9.09 |      90.91
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         1 |         0 |         0 |          1
+   |      0.00 |      9.09 |      0.00 |      0.00 |       9.09
+---+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         1 |         1 |         11
+
+Statistics for Table of F1 by B3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 0.4125       0.9376
+Likelihood Ratio Chi-Square               3 0.6737       0.8794
+Mantel-Haenszel Chi-Square                1 0.1440       0.7043
+
+Phi Coefficient                      0.1936
+Contingency Coefficient              0.1901
+Cramer's V                           0.1936
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by B3
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         6 |         0 |         1 |          8
+   |      9.09 |     54.55 |      0.00 |      9.09 |      72.73
+---+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         2 |         1 |         0 |          3
+   |      0.00 |     18.18 |      9.09 |      0.00 |      27.27
+---+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         1 |         1 |         11
+
+Statistics for Table of F2 by B3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 3.4375       0.3290
+Likelihood Ratio Chi-Square               3 3.8936       0.2732
+Mantel-Haenszel Chi-Square                1 0.3750       0.5403
+
+Phi Coefficient                      0.5590
+Contingency Coefficient              0.4880
+Cramer's V                           0.5590
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by B3
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         0 |         0 |          1
+   |      0.00 |      9.09 |      0.00 |      0.00 |       9.09
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         3 |         0 |         1 |          5
+   |      9.09 |     27.27 |      0.00 |      9.09 |      45.45
+---+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         4 |         0 |         0 |          4
+   |      0.00 |     36.36 |      0.00 |      0.00 |      36.36
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         1 |         0 |          1
+   |      0.00 |      0.00 |      9.09 |      0.00 |       9.09
+---+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         1 |         1 |         11
+
+Statistics for Table of F3 by B3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 13.7500       0.1315
+Likelihood Ratio Chi-Square               9 9.9799       0.3521
+Mantel-Haenszel Chi-Square                1 0.7005       0.4026
+
+Phi Coefficient                      1.1180
+Contingency Coefficient              0.7454
+Cramer's V                           0.6455
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by B3
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         3 |         0 |         0 |          3
+   |      0.00 |     27.27 |      0.00 |      0.00 |      27.27
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         3 |         0 |         1 |          4
+   |      0.00 |     27.27 |      0.00 |      9.09 |      36.36
+---+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         2 |         1 |         0 |          4
+   |      9.09 |     18.18 |      9.09 |      0.00 |      36.36
+---+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         1 |         1 |         11
+
+Statistics for Table of F4 by B3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 5.8437       0.4409
+Likelihood Ratio Chi-Square               6 6.6662       0.3528
+Mantel-Haenszel Chi-Square                1 0.1347       0.7136
+
+Phi Coefficient                      0.7289
+Contingency Coefficient              0.5890
+Cramer's V                           0.5154
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by B3
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         0 |         1 |          3
+   |      0.00 |     18.18 |      0.00 |      9.09 |      27.27
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         6 |         1 |         0 |          8
+   |      9.09 |     54.55 |      9.09 |      0.00 |      72.73
+---+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         1 |         1 |         11
+
+Statistics for Table of F5 by B3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 3.4375       0.3290
+Likelihood Ratio Chi-Square               3 3.8936       0.2732
+Mantel-Haenszel Chi-Square                1 1.1267       0.2885
+
+Phi Coefficient                      0.5590
+Contingency Coefficient              0.4880
+Cramer's V                           0.5590
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by B3
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         3 |         0 |         1 |          4
+   |      0.00 |     27.27 |      0.00 |      9.09 |      36.36
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         2 |         0 |         0 |          3
+   |      9.09 |     18.18 |      0.00 |      0.00 |      27.27
+---+-----------+-----------+-----------+-----------+-----------
+5  |         0 |         3 |         1 |         0 |          4
+   |      0.00 |     27.27 |      9.09 |      0.00 |      36.36
+---+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         1 |         1 |         11
+
+Statistics for Table of F6 by B3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 6.1875       0.4025
+Likelihood Ratio Chi-Square               6 6.6662       0.3528
+Mantel-Haenszel Chi-Square                1 0.0052       0.9424
+
+Phi Coefficient                      0.7500
+Contingency Coefficient              0.6000
+Cramer's V                           0.5303
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by B4
+
+Frequency
+Percent
+
+F1 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         8 |        12 |         20
+   |     32.00 |     48.00 |      80.00
+---+-----------+-----------+-----------
+2  |         2 |         3 |          5
+   |      8.00 |     12.00 |      20.00
+---+-----------+-----------+-----------
+Total |        10 |        15 |         25
+
+Statistics for Table of F1 by B4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.0000       1.0000
+Likelihood Ratio Chi-Square               1 0.0000       1.0000
+Continuity Adj. Chi-Square                1 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.0000
+Contingency Coefficient              0.0000
+Cramer's V                           0.0000
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            8
+Left-sided Pr <= F                             0.6866
+Right-sided Pr >= F                            0.6988
+
+Table Probability (P)                          0.3854
+Two-sided Pr <= P                              1.0000
+
+
+Table of F2 by B4
+
+Frequency
+Percent
+
+F2 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         1 |         1 |          2
+   |      4.00 |      4.00 |       8.00
+---+-----------+-----------+-----------
+2  |         3 |         9 |         12
+   |     12.00 |     36.00 |      48.00
+---+-----------+-----------+-----------
+3  |         6 |         5 |         11
+   |     24.00 |     20.00 |      44.00
+---+-----------+-----------+-----------
+Total |        10 |        15 |         25
+
+Statistics for Table of F2 by B4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.1780       0.3365
+Likelihood Ratio Chi-Square               2 2.2237       0.3289
+Mantel-Haenszel Chi-Square                1 0.8033       0.3701
+
+Phi Coefficient                      0.2952
+Contingency Coefficient              0.2831
+Cramer's V                           0.2952
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by B4
+
+Frequency
+Percent
+
+F3 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         2 |         1 |          3
+   |      8.00 |      4.00 |      12.00
+---+-----------+-----------+-----------
+2  |         2 |         7 |          9
+   |      8.00 |     28.00 |      36.00
+---+-----------+-----------+-----------
+3  |         4 |         6 |         10
+   |     16.00 |     24.00 |      40.00
+---+-----------+-----------+-----------
+4  |         2 |         1 |          3
+   |      8.00 |      4.00 |      12.00
+---+-----------+-----------+-----------
+Total |        10 |        15 |         25
+
+Statistics for Table of F3 by B4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 2.9630       0.3974
+Likelihood Ratio Chi-Square               3 3.0175       0.3889
+Mantel-Haenszel Chi-Square                1 0.1404       0.7079
+
+Phi Coefficient                      0.3443
+Contingency Coefficient              0.3255
+Cramer's V                           0.3443
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by B4
+
+Frequency
+Percent
+
+F4 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         4 |         2 |          6
+   |     16.00 |      8.00 |      24.00
+---+-----------+-----------+-----------
+2  |         5 |         8 |         13
+   |     20.00 |     32.00 |      52.00
+---+-----------+-----------+-----------
+3  |         1 |         5 |          6
+   |      4.00 |     20.00 |      24.00
+---+-----------+-----------+-----------
+Total |        10 |        15 |         25
+
+Statistics for Table of F4 by B4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 3.1517       0.2068
+Likelihood Ratio Chi-Square               2 3.2824       0.1937
+Mantel-Haenszel Chi-Square                1 3.0000       0.0833
+
+Phi Coefficient                      0.3551
+Contingency Coefficient              0.3346
+Cramer's V                           0.3551
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by B4
+
+Frequency
+Percent
+
+F5 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         4 |         5 |          9
+   |     16.00 |     20.00 |      36.00
+---+-----------+-----------+-----------
+2  |         6 |        10 |         16
+   |     24.00 |     40.00 |      64.00
+---+-----------+-----------+-----------
+Total |        10 |        15 |         25
+
+Statistics for Table of F5 by B4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.1157       0.7337
+Likelihood Ratio Chi-Square               1 0.1153       0.7342
+Continuity Adj. Chi-Square                1 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.1111       0.7389
+
+Phi Coefficient                      0.0680
+Contingency Coefficient              0.0679
+Cramer's V                           0.0680
+
+WARNING: 25% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            4
+Left-sided Pr <= F                             0.7784
+Right-sided Pr >= F                            0.5303
+
+Table Probability (P)                          0.3087
+Two-sided Pr <= P                              1.0000
+
+
+Table of F6 by B4
+
+Frequency
+Percent
+
+F6 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         4 |         5 |          9
+   |     16.00 |     20.00 |      36.00
+---+-----------+-----------+-----------
+2  |         5 |         5 |         10
+   |     20.00 |     20.00 |      40.00
+---+-----------+-----------+-----------
+4  |         1 |         0 |          1
+   |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------
+5  |         0 |         5 |          5
+   |      0.00 |     20.00 |      20.00
+---+-----------+-----------+-----------
+Total |        10 |        15 |         25
+
+Statistics for Table of F6 by B4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 5.3241       0.1495
+Likelihood Ratio Chi-Square               3 7.4223       0.0596
+Mantel-Haenszel Chi-Square                1 1.9509       0.1625
+
+Phi Coefficient                      0.4615
+Contingency Coefficient              0.4190
+Cramer's V                           0.4615
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by B6
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         8 |         5 |         6 |         1 |         20
+   |     32.00 |     20.00 |     24.00 |      4.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         1 |         2 |         2 |          5
+   |      0.00 |      4.00 |      8.00 |      8.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         6 |         8 |         3 |         25
+
+Statistics for Table of F1 by B6
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 6.2500       0.1001
+Likelihood Ratio Chi-Square               3 6.7969       0.0787
+Mantel-Haenszel Chi-Square                1 5.2048       0.0225
+
+Phi Coefficient                      0.5000
+Contingency Coefficient              0.4472
+Cramer's V                           0.5000
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by B6
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         0 |         0 |         0 |          2
+   |      8.00 |      0.00 |      0.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         4 |         4 |         2 |         12
+   |      8.00 |     16.00 |     16.00 |      8.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         4 |         2 |         4 |         1 |         11
+   |     16.00 |      8.00 |     16.00 |      4.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         6 |         8 |         3 |         25
+
+Statistics for Table of F2 by B6
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 6.1553       0.4060
+Likelihood Ratio Chi-Square               6 6.5966       0.3598
+Mantel-Haenszel Chi-Square                1 0.3135       0.5756
+
+Phi Coefficient                      0.4962
+Contingency Coefficient              0.4445
+Cramer's V                           0.3509
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by B6
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         0 |         1 |         0 |          3
+   |      8.00 |      0.00 |      4.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         3 |         2 |         2 |          9
+   |      8.00 |     12.00 |      8.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         3 |         3 |         4 |         0 |         10
+   |     12.00 |     12.00 |     16.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         1 |         0 |         1 |         1 |          3
+   |      4.00 |      0.00 |      4.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         6 |         8 |         3 |         25
+
+Statistics for Table of F3 by B6
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 7.2801       0.6080
+Likelihood Ratio Chi-Square               9 9.4795       0.3942
+Mantel-Haenszel Chi-Square                1 0.4109       0.5215
+
+Phi Coefficient                      0.5396
+Contingency Coefficient              0.4749
+Cramer's V                           0.3116
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by B6
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         0 |         3 |         1 |          6
+   |      8.00 |      0.00 |     12.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         4 |         3 |         5 |         1 |         13
+   |     16.00 |     12.00 |     20.00 |      4.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         2 |         3 |         0 |         1 |          6
+   |      8.00 |     12.00 |      0.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         6 |         8 |         3 |         25
+
+Statistics for Table of F4 by B6
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 6.2634       0.3943
+Likelihood Ratio Chi-Square               6 9.1229       0.1668
+Mantel-Haenszel Chi-Square                1 0.6777       0.4104
+
+Phi Coefficient                      0.5005
+Contingency Coefficient              0.4476
+Cramer's V                           0.3539
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by B6
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         3 |         2 |         3 |         1 |          9
+   |     12.00 |      8.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         5 |         4 |         5 |         2 |         16
+   |     20.00 |     16.00 |     20.00 |      8.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         6 |         8 |         3 |         25
+
+Statistics for Table of F5 by B6
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 0.0434       0.9976
+Likelihood Ratio Chi-Square               3 0.0436       0.9976
+Mantel-Haenszel Chi-Square                1 0.0040       0.9495
+
+Phi Coefficient                      0.0417
+Contingency Coefficient              0.0416
+Cramer's V                           0.0417
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by B6
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         2 |         3 |         2 |          9
+   |      8.00 |      8.00 |     12.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         5 |         1 |         3 |         1 |         10
+   |     20.00 |      4.00 |     12.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         1 |         0 |          1
+   |      0.00 |      0.00 |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------
+5  |         1 |         3 |         1 |         0 |          5
+   |      4.00 |     12.00 |      4.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         6 |         8 |         3 |         25
+
+Statistics for Table of F6 by B6
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 8.8194       0.4541
+Likelihood Ratio Chi-Square               9 8.7999       0.4559
+Mantel-Haenszel Chi-Square                1 0.3945       0.5299
+
+Phi Coefficient                      0.5940
+Contingency Coefficient              0.5107
+Cramer's V                           0.3429
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by B7
+
+Frequency
+Percent
+
+F1 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |        16 |         4 |         20
+   |     64.00 |     16.00 |      80.00
+---+-----------+-----------+-----------
+2  |         5 |         0 |          5
+   |     20.00 |      0.00 |      20.00
+---+-----------+-----------+-----------
+Total |        21 |         4 |         25
+
+Statistics for Table of F1 by B7
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 1.1905       0.2752
+Likelihood Ratio Chi-Square               1 1.9674       0.1607
+Continuity Adj. Chi-Square                1 0.1674       0.6824
+Mantel-Haenszel Chi-Square                1 1.1429       0.2850
+
+Phi Coefficient                     -0.2182
+Contingency Coefficient              0.2132
+Cramer's V                          -0.2182
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                           16
+Left-sided Pr <= F                             0.3830
+Right-sided Pr >= F                            1.0000
+
+Table Probability (P)                          0.3830
+Two-sided Pr <= P                              0.5494
+
+
+Table of F2 by B7
+
+Frequency
+Percent
+
+F2 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         1 |         1 |          2
+   |      4.00 |      4.00 |       8.00
+---+-----------+-----------+-----------
+2  |        11 |         1 |         12
+   |     44.00 |      4.00 |      48.00
+---+-----------+-----------+-----------
+3  |         9 |         2 |         11
+   |     36.00 |      8.00 |      44.00
+---+-----------+-----------+-----------
+Total |        21 |         4 |         25
+
+Statistics for Table of F2 by B7
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.2840       0.3192
+Likelihood Ratio Chi-Square               2 1.8958       0.3876
+Mantel-Haenszel Chi-Square                1 0.1417       0.7066
+
+Phi Coefficient                      0.3023
+Contingency Coefficient              0.2893
+Cramer's V                           0.3023
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by B7
+
+Frequency
+Percent
+
+F3 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         2 |         1 |          3
+   |      8.00 |      4.00 |      12.00
+---+-----------+-----------+-----------
+2  |         9 |         0 |          9
+   |     36.00 |      0.00 |      36.00
+---+-----------+-----------+-----------
+3  |         7 |         3 |         10
+   |     28.00 |     12.00 |      40.00
+---+-----------+-----------+-----------
+4  |         3 |         0 |          3
+   |     12.00 |      0.00 |      12.00
+---+-----------+-----------+-----------
+Total |        21 |         4 |         25
+
+Statistics for Table of F3 by B7
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 4.4147       0.2200
+Likelihood Ratio Chi-Square               3 5.9471       0.1142
+Mantel-Haenszel Chi-Square                1 0.0025       0.9601
+
+Phi Coefficient                      0.4202
+Contingency Coefficient              0.3874
+Cramer's V                           0.4202
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by B7
+
+Frequency
+Percent
+
+F4 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         6 |         0 |          6
+   |     24.00 |      0.00 |      24.00
+---+-----------+-----------+-----------
+2  |         9 |         4 |         13
+   |     36.00 |     16.00 |      52.00
+---+-----------+-----------+-----------
+3  |         6 |         0 |          6
+   |     24.00 |      0.00 |      24.00
+---+-----------+-----------+-----------
+Total |        21 |         4 |         25
+
+Statistics for Table of F4 by B7
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 4.3956       0.1110
+Likelihood Ratio Chi-Square               2 5.9352       0.0514
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.4193
+Contingency Coefficient              0.3867
+Cramer's V                           0.4193
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by B7
+
+Frequency
+Percent
+
+F5 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         8 |         1 |          9
+   |     32.00 |      4.00 |      36.00
+---+-----------+-----------+-----------
+2  |        13 |         3 |         16
+   |     52.00 |     12.00 |      64.00
+---+-----------+-----------+-----------
+Total |        21 |         4 |         25
+
+Statistics for Table of F5 by B7
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.2501       0.6170
+Likelihood Ratio Chi-Square               1 0.2620       0.6087
+Continuity Adj. Chi-Square                1 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.2401       0.6241
+
+Phi Coefficient                      0.1000
+Contingency Coefficient              0.0995
+Cramer's V                           0.1000
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            8
+Left-sided Pr <= F                             0.8561
+Right-sided Pr >= F                            0.5423
+
+Table Probability (P)                          0.3984
+Two-sided Pr <= P                              1.0000
+
+
+Table of F6 by B7
+
+Frequency
+Percent
+
+F6 |         1 |         2 |      Total
+---+-----------+-----------+-----------
+1  |         9 |         0 |          9
+   |     36.00 |      0.00 |      36.00
+---+-----------+-----------+-----------
+2  |         7 |         3 |         10
+   |     28.00 |     12.00 |      40.00
+---+-----------+-----------+-----------
+4  |         1 |         0 |          1
+   |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------
+5  |         4 |         1 |          5
+   |     16.00 |      4.00 |      20.00
+---+-----------+-----------+-----------
+Total |        21 |         4 |         25
+
+Statistics for Table of F6 by B7
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 3.4226       0.3309
+Likelihood Ratio Chi-Square               3 4.7622       0.1901
+Mantel-Haenszel Chi-Square                1 0.3812       0.5370
+
+Phi Coefficient                      0.3700
+Contingency Coefficient              0.3470
+Cramer's V                           0.3700
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by C1_1
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         7 |        11 |         0 |         20
+   |      8.00 |     28.00 |     44.00 |      0.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         0 |         4 |         1 |          5
+   |      0.00 |      0.00 |     16.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         7 |        15 |         1 |         25
+
+Statistics for Table of F1 by C1_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 6.6667       0.0833
+Likelihood Ratio Chi-Square               3 7.6227       0.0545
+Mantel-Haenszel Chi-Square                1 4.5000       0.0339
+
+Phi Coefficient                      0.5164
+Contingency Coefficient              0.4588
+Cramer's V                           0.5164
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by C1_1
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         2 |         0 |          2
+   |      0.00 |      0.00 |      8.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         2 |         9 |         0 |         12
+   |      4.00 |      8.00 |     36.00 |      0.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         5 |         4 |         1 |         11
+   |      4.00 |     20.00 |     16.00 |      4.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         7 |        15 |         1 |         25
+
+Statistics for Table of F2 by C1_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 5.7657       0.4499
+Likelihood Ratio Chi-Square               6 6.8029       0.3395
+Mantel-Haenszel Chi-Square                1 1.1803       0.2773
+
+Phi Coefficient                      0.4802
+Contingency Coefficient              0.4329
+Cramer's V                           0.3396
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by C1_1
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         3 |         0 |          3
+   |      0.00 |      0.00 |     12.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         2 |         6 |         0 |          9
+   |      4.00 |      8.00 |     24.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         3 |         6 |         0 |         10
+   |      4.00 |     12.00 |     24.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         2 |         0 |         1 |          3
+   |      0.00 |      8.00 |      0.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         7 |        15 |         1 |         25
+
+Statistics for Table of F3 by C1_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 13.2024       0.1537
+Likelihood Ratio Chi-Square               9 12.6326       0.1799
+Mantel-Haenszel Chi-Square                1 0.3553       0.5511
+
+Phi Coefficient                      0.7267
+Contingency Coefficient              0.5879
+Cramer's V                           0.4196
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by C1_1
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         0 |         5 |         0 |          6
+   |      4.00 |      0.00 |     20.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         4 |         8 |         0 |         13
+   |      4.00 |     16.00 |     32.00 |      0.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         3 |         2 |         1 |          6
+   |      0.00 |     12.00 |      8.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         7 |        15 |         1 |         25
+
+Statistics for Table of F4 by C1_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 8.2250       0.2221
+Likelihood Ratio Chi-Square               6 9.8161       0.1326
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.5736
+Contingency Coefficient              0.4975
+Cramer's V                           0.4056
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by C1_1
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         3 |         4 |         0 |          9
+   |      8.00 |     12.00 |     16.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         4 |        11 |         1 |         16
+   |      0.00 |     16.00 |     44.00 |      4.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         7 |        15 |         1 |         25
+
+Statistics for Table of F5 by C1_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 4.8280       0.1848
+Likelihood Ratio Chi-Square               3 5.7127       0.1265
+Mantel-Haenszel Chi-Square                1 4.0139       0.0451
+
+Phi Coefficient                      0.4395
+Contingency Coefficient              0.4023
+Cramer's V                           0.4395
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by C1_1
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         1 |         6 |         1 |          9
+   |      4.00 |      4.00 |     24.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         3 |         6 |         0 |         10
+   |      4.00 |     12.00 |     24.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         0 |         0 |          1
+   |      0.00 |      4.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------
+5  |         0 |         2 |         3 |         0 |          5
+   |      0.00 |      8.00 |     12.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         2 |         7 |        15 |         1 |         25
+
+Statistics for Table of F6 by C1_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 6.1230       0.7275
+Likelihood Ratio Chi-Square               9 6.9490       0.6424
+Mantel-Haenszel Chi-Square                1 0.2828       0.5949
+
+Phi Coefficient                      0.4949
+Contingency Coefficient              0.4435
+Cramer's V                           0.2857
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by C1_4
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |        13 |         5 |         2 |         20
+   |     52.00 |     20.00 |      8.00 |      80.00
+---+-----------+-----------+-----------+-----------
+2  |         3 |         2 |         0 |          5
+   |     12.00 |      8.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |        16 |         7 |         2 |         25
+
+Statistics for Table of F1 by C1_4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 0.8371       0.6580
+Likelihood Ratio Chi-Square               2 1.2019       0.5483
+Mantel-Haenszel Chi-Square                1 0.0236       0.8779
+
+Phi Coefficient                      0.1830
+Contingency Coefficient              0.1800
+Cramer's V                           0.1830
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by C1_4
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         2 |         0 |         0 |          2
+   |      8.00 |      0.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------
+2  |         5 |         5 |         2 |         12
+   |     20.00 |     20.00 |      8.00 |      48.00
+---+-----------+-----------+-----------+-----------
+3  |         9 |         2 |         0 |         11
+   |     36.00 |      8.00 |      0.00 |      44.00
+---+-----------+-----------+-----------+-----------
+Total |        16 |         7 |         2 |         25
+
+Statistics for Table of F2 by C1_4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 5.7917       0.2153
+Likelihood Ratio Chi-Square               4 7.0981       0.1308
+Mantel-Haenszel Chi-Square                1 0.9298       0.3349
+
+Phi Coefficient                      0.4813
+Contingency Coefficient              0.4337
+Cramer's V                           0.3403
+
+WARNING: 78% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by C1_4
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         2 |         1 |         0 |          3
+   |      8.00 |      4.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------
+2  |         5 |         3 |         1 |          9
+   |     20.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------
+3  |         7 |         2 |         1 |         10
+   |     28.00 |      8.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         2 |         1 |         0 |          3
+   |      8.00 |      4.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------
+Total |        16 |         7 |         2 |         25
+
+Statistics for Table of F3 by C1_4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 1.1830       0.9777
+Likelihood Ratio Chi-Square               6 1.6671       0.9476
+Mantel-Haenszel Chi-Square                1 0.0671       0.7956
+
+Phi Coefficient                      0.2175
+Contingency Coefficient              0.2126
+Cramer's V                           0.1538
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by C1_4
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         4 |         2 |         0 |          6
+   |     16.00 |      8.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------
+2  |         8 |         3 |         2 |         13
+   |     32.00 |     12.00 |      8.00 |      52.00
+---+-----------+-----------+-----------+-----------
+3  |         4 |         2 |         0 |          6
+   |     16.00 |      8.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------
+Total |        16 |         7 |         2 |         25
+
+Statistics for Table of F4 by C1_4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 2.1062       0.7162
+Likelihood Ratio Chi-Square               4 2.8759       0.5788
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.2903
+Contingency Coefficient              0.2788
+Cramer's V                           0.2052
+
+WARNING: 89% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by C1_4
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         6 |         2 |         1 |          9
+   |     24.00 |      8.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |        10 |         5 |         1 |         16
+   |     40.00 |     20.00 |      4.00 |      64.00
+---+-----------+-----------+-----------+-----------
+Total |        16 |         7 |         2 |         25
+
+Statistics for Table of F5 by C1_4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 0.3534       0.8380
+Likelihood Ratio Chi-Square               2 0.3525       0.8384
+Mantel-Haenszel Chi-Square                1 0.0007       0.9796
+
+Phi Coefficient                      0.1189
+Contingency Coefficient              0.1181
+Cramer's V                           0.1189
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by C1_4
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         5 |         4 |         0 |          9
+   |     20.00 |     16.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         8 |         2 |         0 |         10
+   |     32.00 |      8.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         0 |          1
+   |      0.00 |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------
+5  |         3 |         0 |         2 |          5
+   |     12.00 |      0.00 |      8.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |        16 |         7 |         2 |         25
+
+Statistics for Table of F6 by C1_4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 13.5020       0.0357
+Likelihood Ratio Chi-Square               6 13.1021       0.0414
+Mantel-Haenszel Chi-Square                1 1.7891       0.1810
+
+Phi Coefficient                      0.7349
+Contingency Coefficient              0.5922
+Cramer's V                           0.5197
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by C2_3
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         7 |         7 |         6 |         20
+   |     28.00 |     28.00 |     24.00 |      80.00
+---+-----------+-----------+-----------+-----------
+2  |         2 |         3 |         0 |          5
+   |      8.00 |     12.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |         9 |        10 |         6 |         25
+
+Statistics for Table of F1 by C2_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.1528       0.3408
+Likelihood Ratio Chi-Square               2 3.2681       0.1951
+Mantel-Haenszel Chi-Square                1 0.8033       0.3701
+
+Phi Coefficient                      0.2934
+Contingency Coefficient              0.2816
+Cramer's V                           0.2934
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by C2_3
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         2 |         0 |         0 |          2
+   |      8.00 |      0.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------
+2  |         4 |         5 |         3 |         12
+   |     16.00 |     20.00 |     12.00 |      48.00
+---+-----------+-----------+-----------+-----------
+3  |         3 |         5 |         3 |         11
+   |     12.00 |     20.00 |     12.00 |      44.00
+---+-----------+-----------+-----------+-----------
+Total |         9 |        10 |         6 |         25
+
+Statistics for Table of F2 by C2_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 3.9562       0.4120
+Likelihood Ratio Chi-Square               4 4.5036       0.3421
+Mantel-Haenszel Chi-Square                1 1.5934       0.2068
+
+Phi Coefficient                      0.3978
+Contingency Coefficient              0.3696
+Cramer's V                           0.2813
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by C2_3
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         2 |         1 |         0 |          3
+   |      8.00 |      4.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------
+2  |         4 |         2 |         3 |          9
+   |     16.00 |      8.00 |     12.00 |      36.00
+---+-----------+-----------+-----------+-----------
+3  |         1 |         6 |         3 |         10
+   |      4.00 |     24.00 |     12.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         2 |         1 |         0 |          3
+   |      8.00 |      4.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------
+Total |         9 |        10 |         6 |         25
+
+Statistics for Table of F3 by C2_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 7.3179       0.2924
+Likelihood Ratio Chi-Square               6 9.1484       0.1654
+Mantel-Haenszel Chi-Square                1 0.2187       0.6400
+
+Phi Coefficient                      0.5410
+Contingency Coefficient              0.4759
+Cramer's V                           0.3826
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by C2_3
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         2 |         3 |         1 |          6
+   |      8.00 |     12.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------
+2  |         6 |         5 |         2 |         13
+   |     24.00 |     20.00 |      8.00 |      52.00
+---+-----------+-----------+-----------+-----------
+3  |         1 |         2 |         3 |          6
+   |      4.00 |      8.00 |     12.00 |      24.00
+---+-----------+-----------+-----------+-----------
+Total |         9 |        10 |         6 |         25
+
+Statistics for Table of F4 by C2_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 3.4580       0.4843
+Likelihood Ratio Chi-Square               4 3.2466       0.5174
+Mantel-Haenszel Chi-Square                1 1.2295       0.2675
+
+Phi Coefficient                      0.3719
+Contingency Coefficient              0.3486
+Cramer's V                           0.2630
+
+WARNING: 89% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by C2_3
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         5 |         3 |         1 |          9
+   |     20.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         4 |         7 |         5 |         16
+   |     16.00 |     28.00 |     20.00 |      64.00
+---+-----------+-----------+-----------+-----------
+Total |         9 |        10 |         6 |         25
+
+Statistics for Table of F5 by C2_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.6235       0.2694
+Likelihood Ratio Chi-Square               2 2.6816       0.2616
+Mantel-Haenszel Chi-Square                1 2.4267       0.1193
+
+Phi Coefficient                      0.3239
+Contingency Coefficient              0.3082
+Cramer's V                           0.3239
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by C2_3
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         3 |         4 |         2 |          9
+   |     12.00 |     16.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         3 |         4 |         3 |         10
+   |     12.00 |     16.00 |     12.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         1 |         0 |         0 |          1
+   |      4.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------
+5  |         2 |         2 |         1 |          5
+   |      8.00 |      8.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |         9 |        10 |         6 |         25
+
+Statistics for Table of F6 by C2_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 2.1574       0.9047
+Likelihood Ratio Chi-Square               6 2.4183       0.8775
+Mantel-Haenszel Chi-Square                1 0.2733       0.6011
+
+Phi Coefficient                      0.2938
+Contingency Coefficient              0.2819
+Cramer's V                           0.2077
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by C4_2
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         8 |         4 |         7 |         1 |         20
+   |     32.00 |     16.00 |     28.00 |      4.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         1 |         4 |         0 |          5
+   |      0.00 |      4.00 |     16.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         5 |        11 |         1 |         25
+
+Statistics for Table of F1 by C4_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 4.0909       0.2518
+Likelihood Ratio Chi-Square               3 5.5955       0.1330
+Mantel-Haenszel Chi-Square                1 2.4545       0.1172
+
+Phi Coefficient                      0.4045
+Contingency Coefficient              0.3750
+Cramer's V                           0.4045
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by C4_2
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         1 |         1 |          2
+   |      0.00 |      0.00 |      4.00 |      4.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         3 |         3 |         6 |         0 |         12
+   |     12.00 |     12.00 |     24.00 |      0.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         5 |         2 |         4 |         0 |         11
+   |     20.00 |      8.00 |     16.00 |      0.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         5 |        11 |         1 |         25
+
+Statistics for Table of F2 by C4_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 13.7745       0.0323
+Likelihood Ratio Chi-Square               6 8.3024       0.2168
+Mantel-Haenszel Chi-Square                1 3.7601       0.0525
+
+Phi Coefficient                      0.7423
+Contingency Coefficient              0.5960
+Cramer's V                           0.5249
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by C4_2
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         1 |         1 |          3
+   |      0.00 |      4.00 |      4.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         1 |         6 |         0 |          9
+   |      8.00 |      4.00 |     24.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         4 |         3 |         3 |         0 |         10
+   |     16.00 |     12.00 |     12.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         2 |         0 |         1 |         0 |          3
+   |      8.00 |      0.00 |      4.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         5 |        11 |         1 |         25
+
+Statistics for Table of F3 by C4_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 13.2626       0.1511
+Likelihood Ratio Chi-Square               9 11.3596       0.2519
+Mantel-Haenszel Chi-Square                1 4.4234       0.0354
+
+Phi Coefficient                      0.7284
+Contingency Coefficient              0.5887
+Cramer's V                           0.4205
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by C4_2
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         3 |         2 |         1 |          6
+   |      0.00 |     12.00 |      8.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         6 |         2 |         5 |         0 |         13
+   |     24.00 |      8.00 |     20.00 |      0.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         2 |         0 |         4 |         0 |          6
+   |      8.00 |      0.00 |     16.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         5 |        11 |         1 |         25
+
+Statistics for Table of F4 by C4_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 10.8887       0.0919
+Likelihood Ratio Chi-Square               6 12.7290       0.0475
+Mantel-Haenszel Chi-Square                1 0.3636       0.5465
+
+Phi Coefficient                      0.6600
+Contingency Coefficient              0.5508
+Cramer's V                           0.4667
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by C4_2
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         4 |         1 |         3 |         1 |          9
+   |     16.00 |      4.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         4 |         4 |         8 |         0 |         16
+   |     16.00 |     16.00 |     32.00 |      0.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         5 |        11 |         1 |         25
+
+Statistics for Table of F5 by C4_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 3.3775       0.3370
+Likelihood Ratio Chi-Square               3 3.6856       0.2975
+Mantel-Haenszel Chi-Square                1 0.1212       0.7277
+
+Phi Coefficient                      0.3676
+Contingency Coefficient              0.3450
+Cramer's V                           0.3676
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by C4_2
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         3 |         3 |         1 |          9
+   |      8.00 |     12.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         2 |         6 |         0 |         10
+   |      8.00 |      8.00 |     24.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         1 |         0 |         0 |         0 |          1
+   |      4.00 |      0.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------
+5  |         3 |         0 |         2 |         0 |          5
+   |     12.00 |      0.00 |      8.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         8 |         5 |        11 |         1 |         25
+
+Statistics for Table of F6 by C4_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 8.4394       0.4905
+Likelihood Ratio Chi-Square               9 9.4950       0.3929
+Mantel-Haenszel Chi-Square                1 1.8135       0.1781
+
+Phi Coefficient                      0.5810
+Contingency Coefficient              0.5024
+Cramer's V                           0.3354
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by C4_3
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         6 |         8 |         6 |         20
+   |     24.00 |     32.00 |     24.00 |      80.00
+---+-----------+-----------+-----------+-----------
+2  |         4 |         1 |         0 |          5
+   |     16.00 |      4.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |        10 |         9 |         6 |         25
+
+Statistics for Table of F1 by C4_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 4.4444       0.1084
+Likelihood Ratio Chi-Square               2 5.2809       0.0713
+Mantel-Haenszel Chi-Square                1 4.0000       0.0455
+
+Phi Coefficient                      0.4216
+Contingency Coefficient              0.3885
+Cramer's V                           0.4216
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by C4_3
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         1 |         0 |         1 |          2
+   |      4.00 |      0.00 |      4.00 |       8.00
+---+-----------+-----------+-----------+-----------
+2  |         4 |         5 |         3 |         12
+   |     16.00 |     20.00 |     12.00 |      48.00
+---+-----------+-----------+-----------+-----------
+3  |         5 |         4 |         2 |         11
+   |     20.00 |     16.00 |      8.00 |      44.00
+---+-----------+-----------+-----------+-----------
+Total |        10 |         9 |         6 |         25
+
+Statistics for Table of F2 by C4_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 1.8161       0.7695
+Likelihood Ratio Chi-Square               4 2.4106       0.6607
+Mantel-Haenszel Chi-Square                1 0.3896       0.5325
+
+Phi Coefficient                      0.2695
+Contingency Coefficient              0.2602
+Cramer's V                           0.1906
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by C4_3
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         1 |         1 |         1 |          3
+   |      4.00 |      4.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------
+2  |         3 |         4 |         2 |          9
+   |     12.00 |     16.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------
+3  |         5 |         3 |         2 |         10
+   |     20.00 |     12.00 |      8.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         1 |         1 |         1 |          3
+   |      4.00 |      4.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------
+Total |        10 |         9 |         6 |         25
+
+Statistics for Table of F3 by C4_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 1.0031       0.9855
+Likelihood Ratio Chi-Square               6 0.9691       0.9868
+Mantel-Haenszel Chi-Square                1 0.0725       0.7877
+
+Phi Coefficient                      0.2003
+Contingency Coefficient              0.1964
+Cramer's V                           0.1416
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by C4_3
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         3 |         2 |         1 |          6
+   |     12.00 |      8.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------
+2  |         6 |         4 |         3 |         13
+   |     24.00 |     16.00 |     12.00 |      52.00
+---+-----------+-----------+-----------+-----------
+3  |         1 |         3 |         2 |          6
+   |      4.00 |     12.00 |      8.00 |      24.00
+---+-----------+-----------+-----------+-----------
+Total |        10 |         9 |         6 |         25
+
+Statistics for Table of F4 by C4_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 1.8839       0.7571
+Likelihood Ratio Chi-Square               4 2.0617       0.7244
+Mantel-Haenszel Chi-Square                1 1.1719       0.2790
+
+Phi Coefficient                      0.2745
+Contingency Coefficient              0.2647
+Cramer's V                           0.1941
+
+WARNING: 89% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by C4_3
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         5 |         3 |         1 |          9
+   |     20.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         5 |         6 |         5 |         16
+   |     20.00 |     24.00 |     20.00 |      64.00
+---+-----------+-----------+-----------+-----------
+Total |        10 |         9 |         6 |         25
+
+Statistics for Table of F5 by C4_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 1.8519       0.3962
+Likelihood Ratio Chi-Square               2 1.9440       0.3783
+Mantel-Haenszel Chi-Square                1 1.7778       0.1824
+
+Phi Coefficient                      0.2722
+Contingency Coefficient              0.2626
+Cramer's V                           0.2722
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by C4_3
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         5 |         3 |         1 |          9
+   |     20.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         5 |         3 |         2 |         10
+   |     20.00 |     12.00 |      8.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         0 |          1
+   |      0.00 |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------
+5  |         0 |         2 |         3 |          5
+   |      0.00 |      8.00 |     12.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |        10 |         9 |         6 |         25
+
+Statistics for Table of F6 by C4_3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 8.1019       0.2307
+Likelihood Ratio Chi-Square               6 9.6538       0.1400
+Mantel-Haenszel Chi-Square                1 5.7472       0.0165
+
+Phi Coefficient                      0.5693
+Contingency Coefficient              0.4947
+Cramer's V                           0.4025
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by C5_2
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         3 |        10 |         5 |         2 |         20
+   |     12.00 |     40.00 |     20.00 |      8.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         1 |         3 |         0 |          5
+   |      4.00 |      4.00 |     12.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         4 |        11 |         8 |         2 |         25
+
+Statistics for Table of F1 by C5_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 2.9119       0.4054
+Likelihood Ratio Chi-Square               3 3.2344       0.3569
+Mantel-Haenszel Chi-Square                1 0.0550       0.8145
+
+Phi Coefficient                      0.3413
+Contingency Coefficient              0.3230
+Cramer's V                           0.3413
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by C5_2
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         1 |         0 |         0 |          2
+   |      4.00 |      4.00 |      0.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         5 |         5 |         1 |         12
+   |      4.00 |     20.00 |     20.00 |      4.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         2 |         5 |         3 |         1 |         11
+   |      8.00 |     20.00 |     12.00 |      4.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         4 |        11 |         8 |         2 |         25
+
+Statistics for Table of F2 by C5_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 3.2003       0.7833
+Likelihood Ratio Chi-Square               6 3.5394       0.7387
+Mantel-Haenszel Chi-Square                1 0.1769       0.6741
+
+Phi Coefficient                      0.3578
+Contingency Coefficient              0.3369
+Cramer's V                           0.2530
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by C5_2
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         2 |         0 |         0 |          3
+   |      4.00 |      8.00 |      0.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         3 |         4 |         1 |          9
+   |      4.00 |     12.00 |     16.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         2 |         4 |         3 |         1 |         10
+   |      8.00 |     16.00 |     12.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         2 |         1 |         0 |          3
+   |      0.00 |      8.00 |      4.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         4 |        11 |         8 |         2 |         25
+
+Statistics for Table of F3 by C5_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 4.2961       0.8909
+Likelihood Ratio Chi-Square               9 5.9528       0.7446
+Mantel-Haenszel Chi-Square                1 0.2554       0.6133
+
+Phi Coefficient                      0.4145
+Contingency Coefficient              0.3829
+Cramer's V                           0.2393
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by C5_2
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         1 |         3 |         1 |          6
+   |      4.00 |      4.00 |     12.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         3 |         8 |         2 |         0 |         13
+   |     12.00 |     32.00 |      8.00 |      0.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         2 |         3 |         1 |          6
+   |      0.00 |      8.00 |     12.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         4 |        11 |         8 |         2 |         25
+
+Statistics for Table of F4 by C5_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 7.9545       0.2415
+Likelihood Ratio Chi-Square               6 9.9564       0.1265
+Mantel-Haenszel Chi-Square                1 0.1147       0.7349
+
+Phi Coefficient                      0.5641
+Contingency Coefficient              0.4913
+Cramer's V                           0.3989
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by C5_2
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         3 |         5 |         1 |         0 |          9
+   |     12.00 |     20.00 |      4.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         6 |         7 |         2 |         16
+   |      4.00 |     24.00 |     28.00 |      8.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         4 |        11 |         8 |         2 |         25
+
+Statistics for Table of F5 by C5_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 6.1099       0.1064
+Likelihood Ratio Chi-Square               3 6.9857       0.0724
+Mantel-Haenszel Chi-Square                1 5.6896       0.0171
+
+Phi Coefficient                      0.4944
+Contingency Coefficient              0.4432
+Cramer's V                           0.4944
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by C5_2
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         4 |         3 |         0 |          9
+   |      8.00 |     16.00 |     12.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         3 |         4 |         1 |         10
+   |      8.00 |     12.00 |     16.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         0 |         0 |          1
+   |      0.00 |      4.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------
+5  |         0 |         3 |         1 |         1 |          5
+   |      0.00 |     12.00 |      4.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         4 |        11 |         8 |         2 |         25
+
+Statistics for Table of F6 by C5_2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 5.2273       0.8141
+Likelihood Ratio Chi-Square               9 6.8609       0.6516
+Mantel-Haenszel Chi-Square                1 0.7346       0.3914
+
+Phi Coefficient                      0.4573
+Contingency Coefficient              0.4159
+Cramer's V                           0.2640
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by C6_1
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         1 |         9 |        10 |         20
+   |      4.00 |     36.00 |     40.00 |      80.00
+---+-----------+-----------+-----------+-----------
+2  |         0 |         0 |         5 |          5
+   |      0.00 |      0.00 |     20.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |         9 |        15 |         25
+
+Statistics for Table of F1 by C6_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 4.1667       0.1245
+Likelihood Ratio Chi-Square               2 5.9247       0.0517
+Mantel-Haenszel Chi-Square                1 3.5588       0.0592
+
+Phi Coefficient                      0.4082
+Contingency Coefficient              0.3780
+Cramer's V                           0.4082
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by C6_1
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         0 |          2
+   |      0.00 |      8.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------
+2  |         1 |         2 |         9 |         12
+   |      4.00 |      8.00 |     36.00 |      48.00
+---+-----------+-----------+-----------+-----------
+3  |         0 |         5 |         6 |         11
+   |      0.00 |     20.00 |     24.00 |      44.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |         9 |        15 |         25
+
+Statistics for Table of F2 by C6_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 6.5825       0.1597
+Likelihood Ratio Chi-Square               4 7.6789       0.1041
+Mantel-Haenszel Chi-Square                1 0.2777       0.5982
+
+Phi Coefficient                      0.5131
+Contingency Coefficient              0.4565
+Cramer's V                           0.3628
+
+WARNING: 78% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by C6_1
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         1 |          3
+   |      0.00 |      8.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------
+2  |         1 |         2 |         6 |          9
+   |      4.00 |      8.00 |     24.00 |      36.00
+---+-----------+-----------+-----------+-----------
+3  |         0 |         4 |         6 |         10
+   |      0.00 |     16.00 |     24.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         2 |          3
+   |      0.00 |      4.00 |      8.00 |      12.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |         9 |        15 |         25
+
+Statistics for Table of F3 by C6_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 3.5309       0.7399
+Likelihood Ratio Chi-Square               6 3.7775       0.7068
+Mantel-Haenszel Chi-Square                1 0.4770       0.4898
+
+Phi Coefficient                      0.3758
+Contingency Coefficient              0.3518
+Cramer's V                           0.2657
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by C6_1
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         4 |          6
+   |      0.00 |      8.00 |     16.00 |      24.00
+---+-----------+-----------+-----------+-----------
+2  |         1 |         5 |         7 |         13
+   |      4.00 |     20.00 |     28.00 |      52.00
+---+-----------+-----------+-----------+-----------
+3  |         0 |         2 |         4 |          6
+   |      0.00 |      8.00 |     16.00 |      24.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |         9 |        15 |         25
+
+Statistics for Table of F4 by C6_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 1.1396       0.8879
+Likelihood Ratio Chi-Square               4 1.5243       0.8223
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.2135
+Contingency Coefficient              0.2088
+Cramer's V                           0.1510
+
+WARNING: 89% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by C6_1
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         1 |         3 |         5 |          9
+   |      4.00 |     12.00 |     20.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         0 |         6 |        10 |         16
+   |      0.00 |     24.00 |     40.00 |      64.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |         9 |        15 |         25
+
+Statistics for Table of F5 by C6_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 1.8519       0.3962
+Likelihood Ratio Chi-Square               2 2.1182       0.3468
+Mantel-Haenszel Chi-Square                1 0.5523       0.4574
+
+Phi Coefficient                      0.2722
+Contingency Coefficient              0.2626
+Cramer's V                           0.2722
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by C6_1
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         1 |         2 |         6 |          9
+   |      4.00 |      8.00 |     24.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         0 |         6 |         4 |         10
+   |      0.00 |     24.00 |     16.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         1 |          1
+   |      0.00 |      0.00 |      4.00 |       4.00
+---+-----------+-----------+-----------+-----------
+5  |         0 |         1 |         4 |          5
+   |      0.00 |      4.00 |     16.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |         9 |        15 |         25
+
+Statistics for Table of F6 by C6_1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 5.9012       0.4343
+Likelihood Ratio Chi-Square               6 6.4116       0.3787
+Mantel-Haenszel Chi-Square                1 1.0839       0.2978
+
+Phi Coefficient                      0.4858
+Contingency Coefficient              0.4370
+Cramer's V                           0.3435
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by D1
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         1 |        15 |         4 |         20
+   |      4.00 |     60.00 |     16.00 |      80.00
+---+-----------+-----------+-----------+-----------
+2  |         0 |         2 |         3 |          5
+   |      0.00 |      8.00 |     12.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         7 |         25
+
+Statistics for Table of F1 by D1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 3.2563       0.1963
+Likelihood Ratio Chi-Square               2 3.1442       0.2076
+Mantel-Haenszel Chi-Square                1 2.9634       0.0852
+
+Phi Coefficient                      0.3609
+Contingency Coefficient              0.3395
+Cramer's V                           0.3609
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by D1
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         1 |          2
+   |      0.00 |      4.00 |      4.00 |       8.00
+---+-----------+-----------+-----------+-----------
+2  |         1 |         7 |         4 |         12
+   |      4.00 |     28.00 |     16.00 |      48.00
+---+-----------+-----------+-----------+-----------
+3  |         0 |         9 |         2 |         11
+   |      0.00 |     36.00 |      8.00 |      44.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         7 |         25
+
+Statistics for Table of F2 by D1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 2.4987       0.6449
+Likelihood Ratio Chi-Square               4 2.8635       0.5809
+Mantel-Haenszel Chi-Square                1 0.5044       0.4776
+
+Phi Coefficient                      0.3161
+Contingency Coefficient              0.3014
+Cramer's V                           0.2235
+
+WARNING: 78% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by D1
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         1 |          3
+   |      0.00 |      8.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------
+2  |         0 |         6 |         3 |          9
+   |      0.00 |     24.00 |     12.00 |      36.00
+---+-----------+-----------+-----------+-----------
+3  |         1 |         7 |         2 |         10
+   |      4.00 |     28.00 |      8.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         0 |         2 |         1 |          3
+   |      0.00 |      8.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         7 |         25
+
+Statistics for Table of F3 by D1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 1.8908       0.9295
+Likelihood Ratio Chi-Square               6 2.2400       0.8964
+Mantel-Haenszel Chi-Square                1 0.2516       0.6159
+
+Phi Coefficient                      0.2750
+Contingency Coefficient              0.2652
+Cramer's V                           0.1945
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by D1
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         0 |         4 |         2 |          6
+   |      0.00 |     16.00 |      8.00 |      24.00
+---+-----------+-----------+-----------+-----------
+2  |         1 |        10 |         2 |         13
+   |      4.00 |     40.00 |      8.00 |      52.00
+---+-----------+-----------+-----------+-----------
+3  |         0 |         3 |         3 |          6
+   |      0.00 |     12.00 |     12.00 |      24.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         7 |         25
+
+Statistics for Table of F4 by D1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 3.1997       0.5250
+Likelihood Ratio Chi-Square               4 3.5515       0.4701
+Mantel-Haenszel Chi-Square                1 0.3049       0.5808
+
+Phi Coefficient                      0.3578
+Contingency Coefficient              0.3368
+Cramer's V                           0.2530
+
+WARNING: 89% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by D1
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         1 |         6 |         2 |          9
+   |      4.00 |     24.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         0 |        11 |         5 |         16
+   |      0.00 |     44.00 |     20.00 |      64.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         7 |         25
+
+Statistics for Table of F5 by D1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 1.9491       0.3774
+Likelihood Ratio Chi-Square               2 2.2207       0.3294
+Mantel-Haenszel Chi-Square                1 0.8547       0.3552
+
+Phi Coefficient                      0.2792
+Contingency Coefficient              0.2689
+Cramer's V                           0.2792
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by D1
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |      Total
+---+-----------+-----------+-----------+-----------
+1  |         0 |         4 |         5 |          9
+   |      0.00 |     16.00 |     20.00 |      36.00
+---+-----------+-----------+-----------+-----------
+2  |         0 |         9 |         1 |         10
+   |      0.00 |     36.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         0 |          1
+   |      0.00 |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------
+5  |         1 |         3 |         1 |          5
+   |      4.00 |     12.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         7 |         25
+
+Statistics for Table of F6 by D1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 9.6359       0.1408
+Likelihood Ratio Chi-Square               6 9.0021       0.1735
+Mantel-Haenszel Chi-Square                1 3.1601       0.0755
+
+Phi Coefficient                      0.6208
+Contingency Coefficient              0.5275
+Cramer's V                           0.4390
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by D6
+
+Frequency
+
+F1   |      Total
+-----+-----------
+Total |          0
+
+
+Table of F2 by D6
+
+Frequency
+
+F2   |      Total
+-----+-----------
+Total |          0
+
+
+Table of F3 by D6
+
+Frequency
+
+F3   |      Total
+-----+-----------
+Total |          0
+
+
+Table of F4 by D6
+
+Frequency
+
+F4   |      Total
+-----+-----------
+Total |          0
+
+
+Table of F5 by D6
+
+Frequency
+
+F5   |      Total
+-----+-----------
+Total |          0
+
+
+Table of F6 by D6
+
+Frequency
+
+F6   |      Total
+-----+-----------
+Total |          0
+
+
+Table of F1 by E1
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |        15 |         1 |         2 |         2 |         20
+   |      0.00 |     60.00 |      4.00 |      8.00 |      8.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         2 |         2 |         0 |         0 |          5
+   |      4.00 |      8.00 |      8.00 |      0.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         3 |         2 |         2 |         25
+
+Statistics for Table of F1 by E1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 9.8039       0.0439
+Likelihood Ratio Chi-Square               4 8.8859       0.0640
+Mantel-Haenszel Chi-Square                1 0.4851       0.4861
+
+Phi Coefficient                      0.6262
+Contingency Coefficient              0.5307
+Cramer's V                           0.6262
+
+WARNING: 90% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by E1
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         0 |         0 |         0 |          2
+   |      0.00 |      8.00 |      0.00 |      0.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         6 |         2 |         2 |         1 |         12
+   |      4.00 |     24.00 |      8.00 |      8.00 |      4.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         9 |         1 |         0 |         1 |         11
+   |      0.00 |     36.00 |      4.00 |      0.00 |      4.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         3 |         2 |         2 |         25
+
+Statistics for Table of F2 by E1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 5.1452       0.7420
+Likelihood Ratio Chi-Square               8 6.6826       0.5712
+Mantel-Haenszel Chi-Square                1 0.0104       0.9188
+
+Phi Coefficient                      0.4537
+Contingency Coefficient              0.4131
+Cramer's V                           0.3208
+
+WARNING: 87% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by E1
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         3 |         0 |         0 |         0 |          3
+   |      0.00 |     12.00 |      0.00 |      0.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         5 |         1 |         1 |         1 |          9
+   |      4.00 |     20.00 |      4.00 |      4.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         6 |         2 |         1 |         1 |         10
+   |      0.00 |     24.00 |      8.00 |      4.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         3 |         0 |         0 |         0 |          3
+   |      0.00 |     12.00 |      0.00 |      0.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         3 |         2 |         2 |         25
+
+Statistics for Table of F3 by E1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 5.5174       0.9384
+Likelihood Ratio Chi-Square              12 7.2440       0.8411
+Mantel-Haenszel Chi-Square                1 0.0314       0.8595
+
+Phi Coefficient                      0.4698
+Contingency Coefficient              0.4252
+Cramer's V                           0.2712
+
+WARNING: 90% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by E1
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         5 |         1 |         0 |         0 |          6
+   |      0.00 |     20.00 |      4.00 |      0.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         7 |         1 |         2 |         2 |         13
+   |      4.00 |     28.00 |      4.00 |      8.00 |      8.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         5 |         1 |         0 |         0 |          6
+   |      0.00 |     20.00 |      4.00 |      0.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         3 |         2 |         2 |         25
+
+Statistics for Table of F4 by E1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 5.8321       0.6660
+Likelihood Ratio Chi-Square               8 7.7635       0.4569
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.4830
+Contingency Coefficient              0.4349
+Cramer's V                           0.3415
+
+WARNING: 93% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by E1
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         5 |         1 |         2 |         0 |          9
+   |      4.00 |     20.00 |      4.00 |      8.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |        12 |         2 |         0 |         2 |         16
+   |      0.00 |     48.00 |      8.00 |      0.00 |      8.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         3 |         2 |         2 |         25
+
+Statistics for Table of F5 by E1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 6.7879       0.1475
+Likelihood Ratio Chi-Square               4 8.2547       0.0827
+Mantel-Haenszel Chi-Square                1 0.0176       0.8945
+
+Phi Coefficient                      0.5211
+Contingency Coefficient              0.4621
+Cramer's V                           0.5211
+
+WARNING: 80% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by E1
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         4 |         2 |         1 |         1 |          9
+   |      4.00 |     16.00 |      8.00 |      4.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         8 |         1 |         0 |         1 |         10
+   |      0.00 |     32.00 |      4.00 |      0.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         1 |         0 |         0 |         0 |          1
+   |      0.00 |      4.00 |      0.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+5  |         0 |         4 |         0 |         1 |         0 |          5
+   |      0.00 |     16.00 |      0.00 |      4.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |        17 |         3 |         2 |         2 |         25
+
+Statistics for Table of F6 by E1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 7.0452       0.8546
+Likelihood Ratio Chi-Square              12 9.0059       0.7024
+Mantel-Haenszel Chi-Square                1 0.2633       0.6078
+
+Phi Coefficient                      0.5309
+Contingency Coefficient              0.4689
+Cramer's V                           0.3065
+
+WARNING: 90% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by E2
+
+Frequency
+Percent
+
+F1 |         2 |         3 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         5 |        12 |         1 |         20
+   |      8.00 |     20.00 |     48.00 |      4.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         1 |         3 |         0 |          5
+   |      4.00 |      4.00 |     12.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         3 |         6 |        15 |         1 |         25
+
+Statistics for Table of F1 by E2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 0.6250       0.8907
+Likelihood Ratio Chi-Square               3 0.7822       0.8537
+Mantel-Haenszel Chi-Square                1 0.1667       0.6831
+
+Phi Coefficient                      0.1581
+Contingency Coefficient              0.1562
+Cramer's V                           0.1581
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by E2
+
+Frequency
+Percent
+
+F2 |         2 |         3 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         1 |         0 |          2
+   |      0.00 |      4.00 |      4.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         3 |         6 |         1 |         12
+   |      8.00 |     12.00 |     24.00 |      4.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         2 |         8 |         0 |         11
+   |      4.00 |      8.00 |     32.00 |      0.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         3 |         6 |        15 |         1 |         25
+
+Statistics for Table of F2 by E2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 2.8725       0.8247
+Likelihood Ratio Chi-Square               6 3.3545       0.7632
+Mantel-Haenszel Chi-Square                1 0.3306       0.5653
+
+Phi Coefficient                      0.3390
+Contingency Coefficient              0.3210
+Cramer's V                           0.2397
+
+WARNING: 83% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by E2
+
+Frequency
+Percent
+
+F3 |         2 |         3 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         2 |         0 |          3
+   |      0.00 |      4.00 |      8.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         3 |         3 |         1 |          9
+   |      8.00 |     12.00 |     12.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         2 |         7 |         0 |         10
+   |      4.00 |      8.00 |     28.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         3 |         0 |          3
+   |      0.00 |      0.00 |     12.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         3 |         6 |        15 |         1 |         25
+
+Statistics for Table of F3 by E2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 6.5926       0.6795
+Likelihood Ratio Chi-Square               9 8.1599       0.5181
+Mantel-Haenszel Chi-Square                1 1.0658       0.3019
+
+Phi Coefficient                      0.5135
+Contingency Coefficient              0.4568
+Cramer's V                           0.2965
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by E2
+
+Frequency
+Percent
+
+F4 |         2 |         3 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         4 |         0 |          6
+   |      0.00 |      8.00 |     16.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         3 |         4 |         6 |         0 |         13
+   |     12.00 |     16.00 |     24.00 |      0.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         0 |         5 |         1 |          6
+   |      0.00 |      0.00 |     20.00 |      4.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         3 |         6 |        15 |         1 |         25
+
+Statistics for Table of F4 by E2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                6 8.8462       0.1824
+Likelihood Ratio Chi-Square               6 11.0591       0.0866
+Mantel-Haenszel Chi-Square                1 1.3889       0.2386
+
+Phi Coefficient                      0.5948
+Contingency Coefficient              0.5112
+Cramer's V                           0.4206
+
+WARNING: 92% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by E2
+
+Frequency
+Percent
+
+F5 |         2 |         3 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         2 |         5 |         0 |          9
+   |      8.00 |      8.00 |     20.00 |      0.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         4 |        10 |         1 |         16
+   |      4.00 |     16.00 |     40.00 |      4.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         3 |         6 |        15 |         1 |         25
+
+Statistics for Table of F5 by E2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 1.8519       0.6037
+Likelihood Ratio Chi-Square               3 2.1182       0.5482
+Mantel-Haenszel Chi-Square                1 0.9074       0.3408
+
+Phi Coefficient                      0.2722
+Contingency Coefficient              0.2626
+Cramer's V                           0.2722
+
+WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by E2
+
+Frequency
+Percent
+
+F6 |         2 |         3 |         5 |         6 |      Total
+---+-----------+-----------+-----------+-----------+-----------
+1  |         2 |         1 |         5 |         1 |          9
+   |      8.00 |      4.00 |     20.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         4 |         5 |         0 |         10
+   |      4.00 |     16.00 |     20.00 |      0.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         1 |         0 |          1
+   |      0.00 |      0.00 |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------
+5  |         0 |         1 |         4 |         0 |          5
+   |      0.00 |      4.00 |     16.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------
+Total |         3 |         6 |        15 |         1 |         25
+
+Statistics for Table of F6 by E2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 6.0741       0.7325
+Likelihood Ratio Chi-Square               9 7.0554       0.6313
+Mantel-Haenszel Chi-Square                1 0.6585       0.4171
+
+Phi Coefficient                      0.4929
+Contingency Coefficient              0.4421
+Cramer's V                           0.2846
+
+WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by E3
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         6 |         5 |         4 |         4 |         20
+   |      4.00 |     24.00 |     20.00 |     16.00 |     16.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         2 |         2 |         1 |         0 |          5
+   |      0.00 |      8.00 |      8.00 |      4.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         7 |         5 |         4 |         25
+
+Statistics for Table of F1 by E3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 1.6964       0.7914
+Likelihood Ratio Chi-Square               4 2.6430       0.6192
+Mantel-Haenszel Chi-Square                1 0.4706       0.4927
+
+Phi Coefficient                      0.2605
+Contingency Coefficient              0.2521
+Cramer's V                           0.2605
+
+WARNING: 80% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by E3
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         1 |         0 |         1 |          2
+   |      0.00 |      0.00 |      4.00 |      0.00 |      4.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         3 |         4 |         3 |         2 |         12
+   |      0.00 |     12.00 |     16.00 |     12.00 |      8.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         5 |         2 |         2 |         1 |         11
+   |      4.00 |     20.00 |      8.00 |      8.00 |      4.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         7 |         5 |         4 |         25
+
+Statistics for Table of F2 by E3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 5.9098       0.6573
+Likelihood Ratio Chi-Square               8 6.7671       0.5620
+Mantel-Haenszel Chi-Square                1 2.7850       0.0952
+
+Phi Coefficient                      0.4862
+Contingency Coefficient              0.4373
+Cramer's V                           0.3438
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by E3
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         1 |         1 |         1 |          3
+   |      0.00 |      0.00 |      4.00 |      4.00 |      4.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         3 |         3 |         1 |         2 |          9
+   |      0.00 |     12.00 |     12.00 |      4.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         0 |         5 |         3 |         1 |         1 |         10
+   |      0.00 |     20.00 |     12.00 |      4.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         1 |         0 |         0 |         2 |         0 |          3
+   |      4.00 |      0.00 |      0.00 |      8.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         7 |         5 |         4 |         25
+
+Statistics for Table of F3 by E3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 17.1220       0.1451
+Likelihood Ratio Chi-Square              12 15.8747       0.1970
+Mantel-Haenszel Chi-Square                1 1.7348       0.1878
+
+Phi Coefficient                      0.8276
+Contingency Coefficient              0.6376
+Cramer's V                           0.4778
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by E3
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         3 |         1 |         2 |          6
+   |      0.00 |      0.00 |     12.00 |      4.00 |      8.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         5 |         3 |         3 |         2 |         13
+   |      0.00 |     20.00 |     12.00 |     12.00 |      8.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         1 |         3 |         1 |         1 |         0 |          6
+   |      4.00 |     12.00 |      4.00 |      4.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         7 |         5 |         4 |         25
+
+Statistics for Table of F4 by E3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 9.5066       0.3014
+Likelihood Ratio Chi-Square               8 11.5606       0.1719
+Mantel-Haenszel Chi-Square                1 4.9632       0.0259
+
+Phi Coefficient                      0.6167
+Contingency Coefficient              0.5249
+Cramer's V                           0.4360
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by E3
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         3 |         0 |         3 |         3 |          9
+   |      0.00 |     12.00 |      0.00 |     12.00 |     12.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         1 |         5 |         7 |         2 |         1 |         16
+   |      4.00 |     20.00 |     28.00 |      8.00 |      4.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         7 |         5 |         4 |         25
+
+Statistics for Table of F5 by E3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 8.3984       0.0780
+Likelihood Ratio Chi-Square               4 10.8571       0.0282
+Mantel-Haenszel Chi-Square                1 3.0901       0.0788
+
+Phi Coefficient                      0.5796
+Contingency Coefficient              0.5015
+Cramer's V                           0.5796
+
+WARNING: 90% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by E3
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         2 |         2 |         3 |         2 |          9
+   |      0.00 |      8.00 |      8.00 |     12.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         5 |         4 |         0 |         1 |         10
+   |      0.00 |     20.00 |     16.00 |      0.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         0 |         1 |         0 |          1
+   |      0.00 |      0.00 |      0.00 |      4.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+5  |         1 |         1 |         1 |         1 |         1 |          5
+   |      4.00 |      4.00 |      4.00 |      4.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         1 |         8 |         7 |         5 |         4 |         25
+
+Statistics for Table of F6 by E3
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 13.4950       0.3341
+Likelihood Ratio Chi-Square              12 13.6433       0.3241
+Mantel-Haenszel Chi-Square                1 0.2080       0.6484
+
+Phi Coefficient                      0.7347
+Contingency Coefficient              0.5921
+Cramer's V                           0.4242
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F1 by E4
+
+Frequency
+Percent
+
+F1 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         7 |         0 |         4 |         8 |         1 |         20
+   |     28.00 |      0.00 |     16.00 |     32.00 |      4.00 |      80.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         0 |         1 |         1 |         2 |         1 |          5
+   |      0.00 |      4.00 |      4.00 |      8.00 |      4.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         7 |         1 |         5 |        10 |         2 |         25
+
+Statistics for Table of F1 by E4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 6.8750       0.1426
+Likelihood Ratio Chi-Square               4 7.2355       0.1240
+Mantel-Haenszel Chi-Square                1 1.3083       0.2527
+
+Phi Coefficient                      0.5244
+Contingency Coefficient              0.4644
+Cramer's V                           0.5244
+
+WARNING: 80% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F2 by E4
+
+Frequency
+Percent
+
+F2 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         0 |         2 |         0 |          2
+   |      0.00 |      0.00 |      0.00 |      8.00 |      0.00 |       8.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         1 |         2 |         6 |         1 |         12
+   |      8.00 |      4.00 |      8.00 |     24.00 |      4.00 |      48.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         5 |         0 |         3 |         2 |         1 |         11
+   |     20.00 |      0.00 |     12.00 |      8.00 |      4.00 |      44.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         7 |         1 |         5 |        10 |         2 |         25
+
+Statistics for Table of F2 by E4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 7.7354       0.4597
+Likelihood Ratio Chi-Square               8 8.8959       0.3512
+Mantel-Haenszel Chi-Square                1 3.0565       0.0804
+
+Phi Coefficient                      0.5563
+Contingency Coefficient              0.4861
+Cramer's V                           0.3933
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F3 by E4
+
+Frequency
+Percent
+
+F3 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         0 |         0 |         3 |         0 |          3
+   |      0.00 |      0.00 |      0.00 |     12.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         0 |         1 |         5 |         1 |          9
+   |      8.00 |      0.00 |      4.00 |     20.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         4 |         1 |         2 |         2 |         1 |         10
+   |     16.00 |      4.00 |      8.00 |      8.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         1 |         0 |         2 |         0 |         0 |          3
+   |      4.00 |      0.00 |      8.00 |      0.00 |      0.00 |      12.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         7 |         1 |         5 |        10 |         2 |         25
+
+Statistics for Table of F3 by E4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 13.2976       0.3478
+Likelihood Ratio Chi-Square              12 14.8641       0.2490
+Mantel-Haenszel Chi-Square                1 3.6927       0.0547
+
+Phi Coefficient                      0.7293
+Contingency Coefficient              0.5893
+Cramer's V                           0.4211
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F4 by E4
+
+Frequency
+Percent
+
+F4 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         1 |         0 |         4 |         0 |          6
+   |      4.00 |      4.00 |      0.00 |     16.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         2 |         0 |         3 |         6 |         2 |         13
+   |      8.00 |      0.00 |     12.00 |     24.00 |      8.00 |      52.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+3  |         4 |         0 |         2 |         0 |         0 |          6
+   |     16.00 |      0.00 |      8.00 |      0.00 |      0.00 |      24.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         7 |         1 |         5 |        10 |         2 |         25
+
+Statistics for Table of F4 by E4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 14.6154       0.0671
+Likelihood Ratio Chi-Square               8 17.6827       0.0237
+Mantel-Haenszel Chi-Square                1 3.4497       0.0633
+
+Phi Coefficient                      0.7646
+Contingency Coefficient              0.6074
+Cramer's V                           0.5407
+
+WARNING: 93% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F5 by E4
+
+Frequency
+Percent
+
+F5 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         1 |         0 |         2 |         4 |         2 |          9
+   |      4.00 |      0.00 |      8.00 |     16.00 |      8.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         6 |         1 |         3 |         6 |         0 |         16
+   |     24.00 |      4.00 |     12.00 |     24.00 |      0.00 |      64.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         7 |         1 |         5 |        10 |         2 |         25
+
+Statistics for Table of F5 by E4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 5.6548       0.2265
+Likelihood Ratio Chi-Square               4 6.7389       0.1503
+Mantel-Haenszel Chi-Square                1 3.5890       0.0582
+
+Phi Coefficient                      0.4756
+Contingency Coefficient              0.4295
+Cramer's V                           0.4756
+
+WARNING: 90% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+Table of F6 by E4
+
+Frequency
+Percent
+
+F6 |         1 |         2 |         3 |         4 |         5 |      Total
+---+-----------+-----------+-----------+-----------+-----------+-----------
+1  |         0 |         1 |         2 |         5 |         1 |          9
+   |      0.00 |      4.00 |      8.00 |     20.00 |      4.00 |      36.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+2  |         4 |         0 |         1 |         4 |         1 |         10
+   |     16.00 |      0.00 |      4.00 |     16.00 |      4.00 |      40.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+4  |         0 |         0 |         1 |         0 |         0 |          1
+   |      0.00 |      0.00 |      4.00 |      0.00 |      0.00 |       4.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+5  |         3 |         0 |         1 |         1 |         0 |          5
+   |     12.00 |      0.00 |      4.00 |      4.00 |      0.00 |      20.00
+---+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         7 |         1 |         5 |        10 |         2 |         25
+
+Statistics for Table of F6 by E4
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               12 12.7262       0.3893
+Likelihood Ratio Chi-Square              12 14.7256       0.2568
+Mantel-Haenszel Chi-Square                1 3.9424       0.0471
+
+Phi Coefficient                      0.7135
+Contingency Coefficient              0.5808
+Cramer's V                           0.4119
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+

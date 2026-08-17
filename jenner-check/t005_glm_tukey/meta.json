@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_glm_tukey",
+  "source_file": "survey.sas",
+  "source_blob_sha": "9f252d50c2b3a919c869a8ed4f71433971e8fab9",
+  "source_commit": "ae3b7a0444283e57d256837b7ff66397a395322a",
+  "notes": "ANOVA-with-Tukey section: PROC FACTOR score feeding PROC GLM CLASS/MODEL/MEANS TUKEY for F1 (sex), copied verbatim from survey.sas (only F1 run here; F2-F6 use the identical technique in the original). Data: 25-row inline sample of the repo's own survey CSV."
+}

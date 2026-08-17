@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_factor_rotate",
+  "source_file": "최종제출용/1조) 대학생 소비지출 실태.sas",
+  "source_blob_sha": "b82a5773ede854840630549b8abea78f2bb358d8",
+  "source_commit": "ae3b7a0444283e57d256837b7ff66397a395322a",
+  "notes": "Varimax-rotated PROC FACTOR call (COV SIMPLE REORDER PLOT OUTSTAT=) from the group's final-report script, applied to the C6 consumption-orientation items. Data: 25-row inline sample of the repo's own survey CSV."
+}

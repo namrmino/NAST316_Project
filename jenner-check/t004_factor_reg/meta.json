@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_factor_reg",
+  "source_file": "survey.sas",
+  "source_blob_sha": "9f252d50c2b3a919c869a8ed4f71433971e8fab9",
+  "source_commit": "ae3b7a0444283e57d256837b7ff66397a395322a",
+  "notes": "C1 scale reduction: manual mean composite, single-factor PROC FACTOR, PROC REG comparing factor score vs. mean (author's own R^2 sanity check), copied verbatim from survey.sas. Data: 25-row inline sample of the repo's own survey CSV."
+}
