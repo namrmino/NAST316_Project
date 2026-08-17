@@ -1,0 +1,46 @@
+
+Eigenvalues of the Correlation Matrix
+             Eigenvalue   Difference   Proportion   Cumulative
+  Factor 1       2.0034       1.1712       0.5009       0.5009
+  Factor 2       0.8322       0.0725       0.2081       0.7089
+  Factor 3       0.7597       0.3552       0.1899       0.8989
+  Factor 4       0.4046       0.0000       0.1011       1.0000
+
+Factor Pattern
+                Factor1
+C1_1             0.6337
+C1_2             0.8330
+C1_3             0.7823
+C1_4             0.5441
+
+Final Communality Estimates
+C1_1             0.4016
+C1_2             0.6939
+C1_3             0.6119
+C1_4             0.2960
+
+Variance Explained by Each Factor
+SS Loadings              2.0034
+Proportion Var           0.5009
+Cumulative Var           0.5009
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: MEAN1                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         7.15011      7.15011  11045.80    <.0001
+Error                  23         0.01489      0.00065                    
+Corrected Total        24         7.16500                                 
+
+Root MSE           0.02544    R-Square            0.9979
+Dependent Mean       1.97000    Adj R-Sq            0.9978
+Coeff Var          1.29149
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   1.97000         0.00509    387.15    <.0001
+Factor1           1   0.38562         0.00367    105.10    <.0001
+

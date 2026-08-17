@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA survey
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote survey (25 rows, 51 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=survey
+
+NOTE: Cronbach Coefficient Alpha = 0.6643
+NOTE: PROC CORR data=survey
+
+NOTE: Cronbach Coefficient Alpha = 0.7413
+NOTE: PROC CORR data=survey
+
+NOTE: Cronbach Coefficient Alpha = 0.6637
+NOTE: PROC CORR data=survey
+
+NOTE: Cronbach Coefficient Alpha = 0.3984
+NOTE: PROC CORR data=survey
+
+NOTE: Cronbach Coefficient Alpha = 0.1813
+NOTE: PROC CORR data=survey
+
+NOTE: Cronbach Coefficient Alpha = 0.2997

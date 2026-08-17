@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_chisq",
+  "source_file": "survey.sas",
+  "source_blob_sha": "9f252d50c2b3a919c869a8ed4f71433971e8fab9",
+  "source_commit": "ae3b7a0444283e57d256837b7ff66397a395322a",
+  "notes": "Chi-square / Cramer's V crosstab section (PROC FREQ TABLES (F1-F6)*(...)/ CHISQ NOROW NOCOL), copied verbatim from survey.sas. Data: 25-row inline sample of the repo's own survey CSV."
+}
